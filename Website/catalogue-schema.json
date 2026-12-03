@@ -1,0 +1,22 @@
+{
+  "headerRow": 6,
+  "collections": ["Designer", "Niche", "Inspired"],
+  "families": ["Citrus", "Floral", "Woody", "Spicy", "Fruity", "Amber", "Musk", "Gourmand", "Other"],
+  "layers": ["Top", "Middle", "Base"],
+  "reviewStatuses": ["Needs confirmation", "Confirmed"],
+  "listingStatuses": ["Draft", "Active", "Hidden"],
+  "productTypes": ["Authentic decant", "Inspired fragrance"],
+  "availability": ["Available", "Sold out"],
+  "yesNo": ["Yes", "No"],
+  "optionalColumns": {
+    "Products": ["Short description", "Accords"],
+    "Variants": ["SKU"]
+  },
+  "sheets": {
+    "Products": ["Product ID", "Product name", "Brand", "Collection", "Review status", "Listing status", "Product type", "Description", "Concentration", "Main photo", "Gallery photos", "New arrival", "Featured", "Personalization", "Personalization price (KSh)", "Formulation ingredients"],
+    "Variants": ["Product ID", "Size (ml)", "Regular price (KSh)", "Selling price (KSh)", "Availability"],
+    "Fragrance_Notes": ["Product ID", "Layer", "Note ID", "Position"],
+    "Notes_Library": ["Note ID", "Note name", "Family", "Ingredient image"],
+    "Promotions": ["Promotion ID", "Announcement", "Badge", "Product ID", "Starts (EAT)", "Ends (EAT)", "Active"]
+  }
+}

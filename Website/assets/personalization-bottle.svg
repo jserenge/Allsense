@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="284" height="414" viewBox="0 0 284 414">
+  <defs>
+    <radialGradient id="shadow">
+      <stop stop-color="#40372e" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#40372e" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cap" cx=".36" cy=".23" r=".69">
+      <stop stop-color="#555452"/>
+      <stop offset=".28" stop-color="#3b3a39"/>
+      <stop offset=".69" stop-color="#242424"/>
+      <stop offset="1" stop-color="#161616"/>
+    </radialGradient>
+    <linearGradient id="glass">
+      <stop stop-color="#928e86" stop-opacity=".5"/>
+      <stop offset=".06" stop-color="#fff" stop-opacity=".8"/>
+      <stop offset=".18" stop-color="#f5f3ed" stop-opacity=".72"/>
+      <stop offset=".65" stop-color="#f9f7f1" stop-opacity=".4"/>
+      <stop offset=".91" stop-color="#fcfbf7" stop-opacity=".72"/>
+      <stop offset="1" stop-color="#a7a096" stop-opacity=".64"/>
+    </linearGradient>
+    <linearGradient id="liquid" x2="0" y2="1">
+      <stop stop-color="#d6b081" stop-opacity=".65"/>
+      <stop offset=".54" stop-color="#dcbd96" stop-opacity=".71"/>
+      <stop offset="1" stop-color="#b99a70" stop-opacity=".75"/>
+    </linearGradient>
+    <linearGradient id="base" x2="0" y2="1">
+      <stop stop-color="#fff" stop-opacity=".18"/>
+      <stop offset=".72" stop-color="#fff" stop-opacity=".67"/>
+      <stop offset="1" stop-color="#888277" stop-opacity=".36"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="144" cy="391" rx="135" ry="21" fill="url(#shadow)"/>
+  <path d="M113 97h58v30h-58z" fill="#b3a799" stroke="#746f65" stroke-opacity=".45"/>
+  <path d="M108 106c-25-21-16-63 12-79 13-8 31-8 44 0 28 16 37 58 12 79z" fill="url(#cap)" stroke="#242424" stroke-width="1.2"/>
+  <path d="M109 51c9-18 26-25 38-24" fill="none" stroke="#fff" stroke-opacity=".16" stroke-linecap="round"/>
+  <path d="M25 144q0-14 21-19c21-4 48-6 66-12h60c18 6 45 8 66 12q21 5 21 19v219q0 20-24 24c-40 5-146 5-186 0q-24-4-24-24z" fill="#f9f5ed" fill-opacity=".55" stroke="#888276" stroke-opacity=".53"/>
+  <path d="M34 159q50-3 108-3t108 3v198q0 15-20 19c-35 4-141 4-176 0q-20-4-20-19z" fill="url(#liquid)"/>
+  <path d="M34 157q50-3 108-3t108 3" fill="none" stroke="#ad8d62" stroke-opacity=".45"/>
+  <path d="M25 144q0-14 21-19c21-4 48-6 66-12h60c18 6 45 8 66 12q21 5 21 19v219q0 20-24 24c-40 5-146 5-186 0q-24-4-24-24z" fill="url(#glass)"/>
+  <path d="M31 357q11 16 111 15t111-15v7q0 16-21 20c-40 5-140 5-180 0q-21-4-21-20z" fill="url(#base)"/>
+  <path d="M37 145q2-11 19-14m-19 21v195m211-195v182" fill="none" stroke="#fff" stroke-opacity=".57" stroke-width="2" stroke-linecap="round"/>
+  <path d="M49 380c35 6 151 6 186 0" fill="none" stroke="#fffcf5" stroke-opacity=".67" stroke-width="2"/>
+</svg>

@@ -1,0 +1,8 @@
+﻿Announcement_ID,Message,Is_Active,Start_Date,End_Date,Display_Order,Link_URL
+signature-scent,DISCOVER YOUR NEXT SIGNATURE SCENT,Yes,,,10,/collections/all-fragrances/
+brand-tagline,A MEMORY IN EVERY NOTE — ALLSENSE,Yes,,,20,
+personalization,MAKE IT PERSONAL — CUSTOMIZE YOUR BOTTLE,Yes,,,30,/#personalization
+new-arrivals,EXPLORE OUR LATEST FRAGRANCE ARRIVALS,Yes,,,40,/collections/new-arrivals/
+designer-and-niche,DISCOVER OUR DESIGNER & NICHE COLLECTIONS,Yes,,,50,/#shop-by-collection
+demo-expired,EXPIRED DEMO ANNOUNCEMENT,Yes,2026-11-01,2026-12-01,60,/collections/designer/
+demo-scheduled,SCHEDULED DEMO ANNOUNCEMENT,Yes,2026-12-09,2026-12-31,70,/collections/niche/

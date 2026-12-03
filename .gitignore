@@ -1,0 +1,33 @@
+# Local materials outside the client repository
+/Business_Requirements/
+/Design_References/
+/HTML_Reference/
+/Documentation/ALLSENSE_Functional_Audit.md
+/Documentation/ALLSENSE-Personalization-Preview.png
+/Documentation/ALLSENSE-Personalized-Gifts-Client-Review.zip
+/Documentation/Catalogue before demo.zip
+/Documentation/Client_Review_Personalized_Gifts/
+/Khadis_Content/Product_Photography/Designer/Tom-Ford-10ml
+
+# Local developer, build and Office files
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+.venv/
+venv/
+node_modules/
+__pycache__/
+*.py[cod]
+/.repo-check-*/
+/Website/dist/
+/Website/.dist-stage-*/
+/Website/.dist-previous-*/
+.pytest_cache/
+.ruff_cache/
+~$*
+*.tmp
+*.log
+Thumbs.db
+.DS_Store

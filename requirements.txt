@@ -1,0 +1,2 @@
+# Pillow is the only build dependency and has no runtime dependencies for this use.
+Pillow==13.0.0
