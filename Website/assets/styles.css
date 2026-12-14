@@ -155,7 +155,7 @@ select {
 .collection-tile:hover img, .product-card:hover .card-image img { transform: scale(1.03); }
 .collection-tile h3 { padding: 18px; text-align: center; text-transform: uppercase; letter-spacing: .1em; }
 .gifting {
-  --ash: #e0e0de;
+  --ash: #d9d9d7;
   background: var(--ash);
   border-top: 1px solid var(--rule);
 }
